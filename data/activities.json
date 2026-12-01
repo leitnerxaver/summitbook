@@ -15267,6 +15267,40 @@
    "start_latlng": [],
    "end_latlng": [],
    "has_track": false
+  },
+  "21187359578": {
+   "name": "Skitour am Morgen",
+   "sport_type": "BackcountrySki",
+   "start_date": "2026-12-01T08:10:07Z",
+   "start_date_local": "2026-12-01T09:10:07Z",
+   "distance": 7197.0,
+   "total_elevation_gain": 813.0,
+   "moving_time": 5075,
+   "elev_high": 2338.6,
+   "total_photo_count": 0,
+   "start_latlng": [
+    47.2,
+    11.3
+   ],
+   "end_latlng": [
+    47.2,
+    11.3
+   ],
+   "has_track": true,
+   "summits": [
+    {
+     "id": 1088031979,
+     "name": "Hoadl",
+     "ele": 2340.0,
+     "lat": 47.183039,
+     "lon": 11.2814914
+    }
+   ],
+   "high_point": [
+    47.183158,
+    11.282047,
+    2338.4
+   ]
   }
  }
 }
