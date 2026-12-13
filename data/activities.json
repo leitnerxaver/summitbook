@@ -15301,6 +15301,70 @@
     11.282047,
     2338.4
    ]
+  },
+  "21331591334": {
+   "name": "Skitour am Morgen",
+   "sport_type": "BackcountrySki",
+   "start_date": "2026-12-13T08:38:31Z",
+   "start_date_local": "2026-12-13T09:38:31Z",
+   "distance": 11247.0,
+   "total_elevation_gain": 1390.0,
+   "moving_time": 9437,
+   "elev_high": 2339.4,
+   "total_photo_count": 3,
+   "start_latlng": [
+    47.2,
+    11.3
+   ],
+   "end_latlng": [
+    47.2,
+    11.3
+   ],
+   "has_track": true,
+   "photos": [
+    {
+     "thumb": "https://d35tn3x5zm6xrc.cloudfront.net/IghqTKF99NFVnxkTVag1NeCODs7Ew9OzPMdw3A03GLs/thumbnails/IghqTKF99NFVnxkTVag1NeCODs7Ew9OzPMdw3A03GLs_600x600.jpg",
+     "full": "https://d35tn3x5zm6xrc.cloudfront.net/IghqTKF99NFVnxkTVag1NeCODs7Ew9OzPMdw3A03GLs/thumbnails/IghqTKF99NFVnxkTVag1NeCODs7Ew9OzPMdw3A03GLs_1080x1920.jpg",
+     "caption": "",
+     "focus": [
+      50,
+      33
+     ]
+    },
+    {
+     "thumb": "https://dgtzuqphqg23d.cloudfront.net/iCzl-_BYTbcisWoS1YlhLqNRvW5HER9JevtApM1MOVM-576x768.jpg",
+     "full": "https://dgtzuqphqg23d.cloudfront.net/iCzl-_BYTbcisWoS1YlhLqNRvW5HER9JevtApM1MOVM-1536x2048.jpg",
+     "caption": "",
+     "focus": [
+      50,
+      48
+     ]
+    },
+    {
+     "thumb": "https://dgtzuqphqg23d.cloudfront.net/10BvnuODx8a93JcWREh1O7Cw_JzdNtlgY9HwUwfT81g-432x768.jpg",
+     "full": "https://dgtzuqphqg23d.cloudfront.net/10BvnuODx8a93JcWREh1O7Cw_JzdNtlgY9HwUwfT81g-1152x2048.jpg",
+     "caption": "",
+     "focus": [
+      50,
+      64
+     ]
+    }
+   ],
+   "photos_for_count": 3,
+   "summits": [
+    {
+     "id": 1088031979,
+     "name": "Hoadl",
+     "ele": 2340.0,
+     "lat": 47.183039,
+     "lon": 11.2814914
+    }
+   ],
+   "high_point": [
+    47.183263,
+    11.28159,
+    2339.4
+   ]
   }
  }
 }
